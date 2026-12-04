@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:8b5cf6,50:6366f1,100:3b82f6&text=Hi%20there,%20I'm%20Bandi%20%F0%9F%91%8B&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=bandicatypn30%20%C2%B7%20AI%2FML%20%2B%20Python&descAlignY=57&descSize=18&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:8b5cf6,50:6366f1,100:3b82f6&text=Hi%20there,%20I'm%20Maul%20%F0%9F%91%8B&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=bandicatypn30%20%C2%B7%20AI%2FML%20%2B%20Python&descAlignY=57&descSize=18&animation=twinkling" width="100%"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=6366F1&center=true&vCenter=true&random=false&width=620&height=45&lines=Python+Developer+%F0%9F%90%8D;AI%2FML+Enthusiast+%F0%9F%A4%96;Data+Science+Lover+%F0%9F%93%8A;Turning+data+into+magic+%E2%9C%A8;Always+learning..." alt="Typing SVG"/></a>
 
@@ -14,20 +14,14 @@
 
 <br/>
 
-## 🧑‍🔬 About Me
-
 ```python
-class BandiDev:
-    def __init__(self):
-        self.username = "bandicatypn30"
-        self.role      = "AI/ML Enthusiast"
-        self.location  = "Indonesia 🇮🇩"
-        self.language  = ["Python", "Indonesian", "English"]
-        self.learning  = ["Deep Learning", "MLOps"]
-        self.motto     = "Data is the new oil, models are the refinery 🛢️"
-
-    def say_hi(self):
-        print("Thanks for dropping by! Let's build something cool 🚀")
+class Maul:
+    username  = "bandicatypn30"
+    role      = "AI/ML Enthusiast"
+    location  = "Indonesia 🇮🇩"
+    languages = ["Python", "Indonesian", "English"]
+    learning  = ["Deep Learning", "MLOps"]
+    motto     = "Data is the new oil, models are the refinery 🛢️"
 ```
 
 <br/>
