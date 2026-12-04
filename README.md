@@ -51,21 +51,12 @@ class Maul:
 
 ## 📊 GitHub Stats
 
-<img src="https://github-readme-stats.vercel.app/api?username=bandicatypn30&show_icons=true&hide_border=true&bg_color=0D1117&title_color=6366F1&icon_color=6366F1&text_color=c9d1d9" height="165" alt="Stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bandicatypn30&layout=compact&hide_border=true&bg_color=0D1117&title_color=6366F1&text_color=c9d1d9" height="165" alt="Top Languages"/>
-<img src="https://streak-stats.demolab.com?user=bandicatypn30&hide_border=true&background=0D1117&ring=6366F1&fire=6366F1&currStreakLabel=6366F1&sideLabels=c9d1d9&currStreakNum=c9d1d9" height="165" alt="Streak"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bandicatypn30&theme=tokyonight" width="100%" alt="Profile Details"/>
 
-</div>
-
-<br/>
-
-<div align="center">
-
-## 🏆 Trophy & Activity
-
-<img src="https://github-profile-trophy.vercel.app/?username=bandicatypn30&theme=tokyonight&no-frame=true&no-bg=true&column=7" width="100%" alt="Trophy"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=bandicatypn30&theme=react-dark&hide_border=true&area=true" width="100%" alt="Activity Graph"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bandicatypn30&theme=tokyonight" height="180" alt="Stats"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=bandicatypn30&theme=tokyonight" height="180" alt="Most Commit Language"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=bandicatypn30&theme=tokyonight" height="180" alt="Productive Time"/>
+<img src="https://streak-stats.demolab.com?user=bandicatypn30&theme=tokyonight&hide_border=true" height="180" alt="Streak"/>
 
 </div>
 
